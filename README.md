@@ -1,16 +1,40 @@
-## Hi there 👋
+<h1 align="center">Menna Eldemerdash</h1>
+<p align="center"><strong>Junior AI / ML Engineer · RAG, AI Agents &amp; Computer Vision</strong></p>
+<p align="center"><a href="https://www.linkedin.com/in/menna-el-demerdash-1121bb297">LinkedIn</a> · <a href="https://github.com/mennaeldemerdash622?tab=repositories">GitHub Projects</a></p>
 
-<!--
-**mennaeldemerdash622/mennaeldemerdash622** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I'm a Computer Science and Artificial Intelligence graduate from Benha National University and an AI Intern at Echo INC. My projects span document retrieval, tool-using LLMs, dialogue summarization, and video classification. I'm open to junior AI and machine learning engineering roles.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+
+### [FinCon RAG Assistant](https://github.com/mennaeldemerdash622/fincon-rag-assistant)
+Financial and regulatory document Q&A. Combines parent–child chunking, ChromaDB vector search, BM25, and cross-encoder reranking. Includes source citations and a retrieval evaluation suite.
+
+### [Autonomous Research Agent](https://github.com/mennaeldemerdash622/autonomous-research-agent)
+A LangGraph research workflow that combines web search, arXiv, Wikipedia, and page extraction. The notebook compares three Groq-hosted models on the same research question. [Open in Colab](https://colab.research.google.com/github/mennaeldemerdash622/autonomous-research-agent/blob/main/research_agent_workshop.ipynb)
+
+### [Dialogue Summarization with T5](https://github.com/mennaeldemerdash622/dialogue-summarization-t5)
+Fine-tuned T5-small on SAMSum conversations for abstractive summarization and built a chat-style Gradio demo.
+
+### [AI Career Assistant](https://github.com/mennaeldemerdash622/ai-career-assistant)
+An LLM assistant for job search, CV feedback, interview preparation, and tailored cover letters.
+
+### Smart Guard · Graduation Project
+A computer vision system that detects abnormal activity in CCTV footage and surfaces alerts in a multi-camera dashboard. The Conv3D, BiLSTM, and attention model achieved **84.67% accuracy** and **85.35% F1** in the project evaluation.
+
+## Tech Stack
+
+- **Languages and data** · `Python` · `SQL` · `pandas` · `NumPy`
+- **LLMs and retrieval** · `LangChain` · `LangGraph` · `Groq` · `ChromaDB` · `BM25`
+- **Machine learning and vision** · `PyTorch` · `Hugging Face Transformers` · `scikit-learn` · `OpenCV`
+- **APIs and demos** · `FastAPI` · `Flask` · `Gradio` · `Streamlit`
+- **Data visualization** · `Power BI` · `DAX` · `Excel`
+
+## Current Focus
+
+At Echo INC., I'm developing practical skills in retrieval-augmented generation, agentic RAG, and AI agents. I'm particularly interested in evaluating whether a system retrieves the right evidence and whether its answer is grounded in that evidence.
+
+## GitHub Activity
+
+[Explore my contribution graph](https://github.com/mennaeldemerdash622#contribution-activity) and [browse my public repositories](https://github.com/mennaeldemerdash622?tab=repositories).
