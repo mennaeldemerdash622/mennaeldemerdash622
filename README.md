@@ -1,7 +1,3 @@
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:12233F,55:373088,100:5B21B6&amp;height=115&amp;section=header" alt="">
-</p>
-
 <h1 align="center">Menna Eldemerdash</h1>
 <p align="center"><strong>Junior AI / ML Engineer</strong><br>Retrieval-Augmented Generation · AI Agents · Computer Vision</p>
 
