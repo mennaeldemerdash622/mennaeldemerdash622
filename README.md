@@ -6,6 +6,8 @@
   <a href="https://github.com/mennaeldemerdash622?tab=repositories"><img alt="Browse GitHub projects" src="https://img.shields.io/badge/Repositories-4338CA?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 </p>
 
+<p align="center"><a href="https://www.linkedin.com/in/menna-el-demerdash-1121bb297">linkedin.com/in/menna-el-demerdash-1121bb297</a></p>
+
 ## About Me
 
 I'm a Computer Science and Artificial Intelligence graduate from Benha National University and an AI Intern at Echo INC. My projects span document retrieval, tool-using LLMs, dialogue summarization, and video classification. I'm open to junior AI and machine learning engineering roles.
