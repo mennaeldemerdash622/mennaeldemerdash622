@@ -1,6 +1,14 @@
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:12233F,55:373088,100:5B21B6&amp;height=115&amp;section=header" alt="">
+</p>
+
 <h1 align="center">Menna Eldemerdash</h1>
-<p align="center"><strong>Junior AI / ML Engineer · RAG, AI Agents &amp; Computer Vision</strong></p>
-<p align="center"><a href="https://www.linkedin.com/in/menna-el-demerdash-1121bb297">LinkedIn</a> · <a href="https://github.com/mennaeldemerdash622?tab=repositories">GitHub Projects</a></p>
+<p align="center"><strong>Junior AI / ML Engineer</strong><br>Retrieval-Augmented Generation · AI Agents · Computer Vision</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/menna-el-demerdash-1121bb297"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
+  <a href="https://github.com/mennaeldemerdash622?tab=repositories"><img alt="Browse GitHub projects" src="https://img.shields.io/badge/Repositories-4338CA?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+</p>
 
 ## About Me
 
@@ -36,5 +44,13 @@ A computer vision system that detects abnormal activity in CCTV footage and surf
 At Echo INC., I'm developing practical skills in retrieval-augmented generation, agentic RAG, and AI agents. I'm particularly interested in evaluating whether a system retrieves the right evidence and whether its answer is grounded in that evidence.
 
 ## GitHub Activity
+
+<p align="center">
+  <img width="690" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mennaeldemerdash622&amp;theme=tokyonight" alt="GitHub contribution activity for Menna Eldemerdash">
+</p>
+<p align="center">
+  <img width="320" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mennaeldemerdash622&amp;theme=tokyonight" alt="Top languages in public repositories">
+  <img width="320" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mennaeldemerdash622&amp;theme=tokyonight" alt="GitHub activity and repository statistics">
+</p>
 
 [Explore my contribution graph](https://github.com/mennaeldemerdash622#contribution-activity) and [browse my public repositories](https://github.com/mennaeldemerdash622?tab=repositories).
