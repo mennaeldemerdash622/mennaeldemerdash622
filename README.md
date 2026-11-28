@@ -2,11 +2,9 @@
 <p align="center"><strong>Junior AI / ML Engineer</strong><br>Retrieval-Augmented Generation · AI Agents · Computer Vision</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/menna-el-demerdash-1121bb297"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/menna-eldemerdash-1121bb297"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
   <a href="https://github.com/mennaeldemerdash622?tab=repositories"><img alt="Browse GitHub projects" src="https://img.shields.io/badge/Repositories-4338CA?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 </p>
-
-<p align="center"><a href="https://www.linkedin.com/in/menna-el-demerdash-1121bb297">linkedin.com/in/menna-el-demerdash-1121bb297</a></p>
 
 ## About Me
 
